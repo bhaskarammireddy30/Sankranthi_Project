@@ -1,6 +1,6 @@
 from langchain_google_genai import ChatGoogleGenerativeAI
 model = "gemini-3.5-flash-lite"
-api_key ="AQ.Ab8RN6J9txJnIUul-iKsAow5Fp0lfA8IoQGF_kFX2EM7dxvzRQ"
+
 temperature = 1.5
 
 llm= ChatGoogleGenerativeAI(
